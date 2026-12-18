@@ -90,7 +90,7 @@
       "id": 2,
       "name": "JioTV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcvUKR4uGCIEK-Qlawxv6mBi0pvNDa5LpL_oKz-MMv3gqyVy3z-GCM0IFE7JRAoydBoG0cGkDbXCNZPK8Diu3rRj5wBiHavqAFrIoxNAz7UCDmnVU14o5raGuzUuoKMolIsbARxp2mUqtXcRuSuoi4jtSKw0mSfS8nwEurhXj7zbGxqIKbRy8pgQMxkPmc/s1600/JioTV-logo.png",
-      "playlist_url": "https://shiny-lake-ee8e.braveo.workers.dev/?ab54dt",
+      "playlist_url": "https://M3U8PLAYLISTTERMINAL-VIP6.lovable.app/api/playlist",
       "cookie_url": ""
     },
     {
@@ -132,21 +132,21 @@
       "id": 6,
       "name": "ZEE5 INDIA",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRUm9FxiIUCkMKlmd0jsXXFM4cQMuXS3IVlJwfl7haYX_boUachS8Ih-2RdjLGzKp1pp90FpSuRgJrmbPLybm4B5_4MKEVSXv5Sq1JH1pD1GhwVhLlF8z2pz6nG0ZqExTo1U3NJMf8fvwFugFyzzt36mRy0QCnS3MsdFAZbow_E5Rz7ItsjDt9t3m14wU/s1600/zee5india-logo.jpeg",
-      "playlist_url": "https://zee5-tv-rape.livemaxlele.workers.dev/playlist.m3u",
+      "playlist_url": "https://zee5-tv-rape.masalathelka.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
     {
       "id": 7,
       "name": "JIO HOTSTAR INDIA",
       "icon_url": "https://yourimageshare.com/ib/Mo5CMGM2my.png",
-      "playlist_url": "https://ambani-ke-channels-tatti.livemaxlele.workers.dev/playlist.m3u",
+      "playlist_url": "https://ambani-ke-channels-tatti.masalathelka.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
     {
       "id": 8,
       "name": "SONYLIV INDIA",
       "icon_url": "https://yourimageshare.com/ib/fhLVQJnanq.png",
-      "playlist_url": "https://sonyliv-50fps-nice.livemaxlele.workers.dev",
+      "playlist_url": "https://sonyliv-50fps-nice.masalathelka.workers.dev",
       "cookie_url": ""
     },
     {
@@ -167,7 +167,7 @@
       "id": 11,
       "name": "VZY INDIA",
       "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwExDVukkNzb3EDYvzAFlEfkOJvAM6CxfcZy9gS4od_w&s=10",
-      "playlist_url": "https://vzy-channels-thelka-banega.livemaxlele.workers.dev/playlist.m3u",
+      "playlist_url": "https://vzy-channels-thelka-banega.masalathelka.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
     {
@@ -196,7 +196,7 @@
       "id": 15,
       "name": "Live Events 1",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqcymyMkwcA7PlI9w5qZZIN4sw5-wZACLF8gcQvy6nk4EtscFOQgMvx1bYU2T0SzWAbOOIkkSsiQ7uatgbeug4uTptTJmatboz1IAZ6HqC2ALfsv3Bj_zvzlu_KYa5gjeEOuDAdpnfRD04RuQ7T42wBWJIp7Ffma3t9EbPfw8BEgYiibuJs6mcqBXo_ts/s1600/LiveEvents1logo.webp",
-      "playlist_url": "https://jhs-lund.livemaxlele.workers.dev/playlist.m3u",
+      "playlist_url": "https://jhs-lund.masalathelka.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
     {

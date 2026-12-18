@@ -116,6 +116,13 @@
     },
     {
       "id": 6,
+      "name": "DishTV",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdQ1J4R02X85PsUM_WrC7DUIQYbLzlhfIHjRhYvd8-NJolDAY8n-EJvbI4046jSpCZaFbsXDfMdA7sgUaoiVwYr0AeUTF3MHhq77ZhtLffHE2EedpI05Ms0h7aaMF5Ii_vlOJ3bc9Vpy2_35qqTV2DMUWvDpGSf-Dp2xUEkKo2E8826shyVBYUs_j2qD4/s1600/dishtvlogo.png",
+      "playlist_url": "https://sflex.fun/SFlex-Vzy/playlist.php",
+      "cookie_url": ""
+    },
+    {
+      "id": 6,
       "name": "ZEE5 INDIA",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRUm9FxiIUCkMKlmd0jsXXFM4cQMuXS3IVlJwfl7haYX_boUachS8Ih-2RdjLGzKp1pp90FpSuRgJrmbPLybm4B5_4MKEVSXv5Sq1JH1pD1GhwVhLlF8z2pz6nG0ZqExTo1U3NJMf8fvwFugFyzzt36mRy0QCnS3MsdFAZbow_E5Rz7ItsjDt9t3m14wU/s1600/zee5india-logo.jpeg",
       "playlist_url": "https://zee5-tv-rape.livemaxlele.workers.dev/playlist.m3u",

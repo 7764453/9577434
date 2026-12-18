@@ -1,0 +1,145 @@
+{
+  "total_links": 26,
+  "ads": {
+    "applovin_sdk_key": "VPhKAwUmuPTFT_fO6JDcbH-qHNBkRhl-nkLKrn2de0R8oNgqmp_O29I-mIDfWDOmb9sxKyS1uHrZ7ixhaapQS_",
+    "banner_id": "fd76a049145acf1e",
+    "interstitial_id": "347fe021c425a44a",
+    "interstitial_id_2": "347fe021c425a44a",
+    "ad_interval_minutes": 10,
+    "zero_star_ad_count": 3,
+    "zero_star_reward_stars": 0.4,
+    "onesignal_app_id": "fd003ea8-2121-45cd-afbc-ff0de9dfc1f3"
+  },
+  "links": [
+    {
+      "id": 1,
+      "title": "blkp",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/blkp"
+    },
+    {
+      "id": 2,
+      "title": "vdip",
+      "url": "https://vidiap.blogspot.com/?m=2"
+    },
+    {
+      "id": 3,
+      "title": "msuc",
+      "url": "https://muspz.blogspot.com/?m=2"
+    },
+    {
+      "id": 4,
+      "title": "bsor",
+      "url": "https://brosap.blogspot.com/?m=2"
+    },
+    {
+      "id": 5,
+      "title": "mvop",
+      "url": "https://movapz.blogspot.com/?m=2"
+    },
+    {
+      "id": 6,
+      "title": "hmop",
+      "url": "https://html5gms.blogspot.com/?m=2"
+    },
+    {
+      "id": 7,
+      "title": "uptd",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/uptd"
+    },
+    {
+      "id": 8,
+      "title": "bkad",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/bkad"
+    },
+    {
+      "id": 9,
+      "title": "pgeu",
+      "url": "https://sflex.fun/content-jiotvplus.media.jio/metadata/v2/livechannels/epg.xml.gz"
+    },
+    {
+      "id": 10,
+      "title": "mntx",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/mntx"
+    },
+    {
+      "id": 11,
+      "title": "ater",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/ater"
+    },
+    {
+      "id": 12,
+      "title": "rgst",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/rgst"
+    },
+    {
+      "id": 13,
+      "title": "gmps",
+      "url": "https://crepypump.blogspot.com/?m=2"
+    },
+    {
+      "id": 14,
+      "title": "dplf",
+      "url": "https://raw.githubusercontent.com/Sflex0719/STBPLUS/refs/heads/main/Zio.m3u"
+    },
+    {
+      "id": 15,
+      "title": "hmos",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/hmos"
+    },
+    {
+      "id": 16,
+      "title": "lgon",
+      "url": "https://script.google.com/macros/s/AKfycbxZ48cdmMpeu4-D1IYCIumPNOjoV8e2e-SB1mU4LFPqMGdn07xUr5ui_XUbcXYsYJAC/exec"
+    },
+    {
+      "id": 17,
+      "title": "hstr",
+      "url": "https://script.google.com/macros/s/AKfycbwJtpigboPdsjC759EuB0WAAEhOtvWIIoB2Fc5b1Fr_W9Rrq34PNxrhmA3PV3pHJVRP/exec"
+    },
+    {
+      "id": 18,
+      "title": "usrb",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/usrb"
+    },
+    {
+      "id": 19,
+      "title": "extn",
+      "url": "https://raw.githubusercontent.com/62394/-/refs/heads/%E2%80%8E/extn"
+    },
+    {
+      "id": 20,
+      "title": "adlt",
+      "url": "1133"
+    },
+    {
+      "id": 21,
+      "title": "firb",
+      "url": "https://pldtab-default-rtdb.firebaseio.com/"
+    },
+    {
+      "id": 22,
+      "title": "ntrb",
+      "url": "https://ntrb-8b897-default-rtdb.firebaseio.com/"
+    },
+    {
+      "id": 23,
+      "title": "splb",
+      "url": "https://lgnstr-default-rtdb.firebaseio.com/"
+    },
+    {
+      "id": 24,
+      "title": "slk1",
+      "url": "https://tshkcomp.blogspot.com/?m=2&step=1"
+    },
+    {
+      "id": 25,
+      "title": "slk2",
+      "url": "https://tshkcomp.blogspot.com/?m=2&step=2"
+    },
+    {
+      "id": 26,
+      "title": "slk3",
+      "url": "https://tshkcomp.blogspot.com/?m=2&step=3"
+    }
+  ]
+}

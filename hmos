@@ -1,0 +1,434 @@
+{ 
+  "show_festival_animation": false,
+  "festival_lottie_url": "https://raw.githubusercontent.com/trxpbc/logo/refs/heads/main/Happy%20Diwali.json",
+  "billboard_message": "👉All LiveTV Server is fixed Use Same Pin For Star Share and Latest Movies",
+  "show_billboard": true,
+  "show_telegram_join": true,
+  "telegram_link": "https://t.me/+gNBZy6GYAylkMDI1",
+  "telegram_show_on_usage": 4,
+  "telegram_title": "Join Our Telegram Channel",
+  "telegram_message": "Latest updates, new servers aur fixes ke liye hamara Telegram channel join karein.",
+  "telegram_button_text": "Join Now",
+  "telegram_later_text": "Not Now",
+  "telegram_icon_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/960px-Telegram_2019_Logo.svg.png",
+  "telegram_dialog_cancelable": true,
+
+  "banners": [
+    {
+      "id": 1,
+      "title": "Scene 2026",
+      "image_url": "https://cdn.district.in/movies-assets/images/cinema/scene-c64f15d0-d824-11f1-8a70-152e5c9391f2.jpg",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/482485/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_482485&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 2,
+      "title": "Street Fighter 2026",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/07/Street-Fighter.jpg",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/481069/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_481069&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 3,
+      "title": "DC 2026",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDXRgSL3aq9mLFrIC-wPadzM5VYP-DBKGygPkB1ZlBQYXyr3GinSY3nfkR&s=10",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/482927/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_482927&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 4,
+      "title": "Hope 2026",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2BeEJAMIIhQzGTK4IwS0BEg3quMnaOg81sXvvTzryddFlJJ6SgBhbXrw&s=10",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/482237/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_482237&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 5,
+      "title": "Parivarik Manoranjan 2026",
+      "image_url": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000027158/179273750600074_Parivarik_Manuranjan_Landscape_Thumb.jpg",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/473118/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_473118&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 6,
+      "title": "Hanuman Ansh 2026",
+      "image_url": "https://cdn.district.in/movies-assets/images/cinema/_Cover-7f7b9e30-7e74-11f1-a143-87c6c2108424.jpg",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/480619/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_480619&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 7,
+      "title": "Hunchback 2026",
+      "image_url": "https://www.heavenofhorror.com/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-Netflix.jpg",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/481279/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_481279&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 8,
+      "title": "OM Operation Mole 2026",
+      "image_url": "https://cdn.district.in/movies-assets/images/cinema/OM-cover%20(1)-e32b4020-e03f-11f1-b2d9-cbe6fb95f8c5-ec89d600-e40d-11f1-aa38-896ebc50bd4c.webp",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/479845/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_479845&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    },
+    {
+      "id": 9,
+      "title": "In a Holidaze",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5aqyPgQWUXOZ36xQWOw_QJF_YUsre9w8xE85hTYwO4_3OssmEJXIZdnwf&s=10",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/482523/stream.mkv?api_key=debea3efce7846f1a5814b2a0713afc4&Static=true&MediaSourceId=mediasource_482523&DeviceId=df114444-7121-4967-8e59-255b00aed3bf",
+      "cookie_url": ""
+    }
+  ],
+  "browse_livetv_apps": [
+    {
+      "id": 1,
+      "name": "JioFAV",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjazKcA4hyphenhyphenUSkAtR8kpJPJBEDvWWLxiXjM0PEV-wm2O0p_s-yuv4I5qHJgJE6UTZ20sRekyRuloTq2bzQp3hj6aK44pElZjbrftuUV17d6bEHAJ7234ajdKbBNBexj8jhd6-tflyrDhXVhwBg7xHHSlMRldGRz7NGwAjZZgGF_X0KCyd-aoJ3Brr9eNRW4/s1600/jiotvfablogo.jpg",
+      "playlist_url": "http://sflex.fun/Sflex-Jio/ZioTvPlus.php",
+      "cookie_url": ""
+    },
+    {
+      "id": 2,
+      "name": "JioTV",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcvUKR4uGCIEK-Qlawxv6mBi0pvNDa5LpL_oKz-MMv3gqyVy3z-GCM0IFE7JRAoydBoG0cGkDbXCNZPK8Diu3rRj5wBiHavqAFrIoxNAz7UCDmnVU14o5raGuzUuoKMolIsbARxp2mUqtXcRuSuoi4jtSKw0mSfS8nwEurhXj7zbGxqIKbRy8pgQMxkPmc/s1600/JioTV-logo.png",
+      "playlist_url": "https://shiny-lake-ee8e.braveo.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 3,
+      "name": "JioSTB",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhigW6T29w8bwG0b8b_MxxMbCxcKvSZicWyq1lYUk4BIvUD0KfhtwHFpBNtdUaHjQBgkdIgnYagmBBGwl-GAuCzm7DnyqG-4AdvR9k8J3uBcgLlx0IyX2P8YcmHsu8vW_ZnrKPqymmMBQYcIxhaBRbwtLZVQ9rNG0hn8XxcZ4yP9EQllkEB2ONM217Lx1Q/s1600/jiostblogo.jpg",
+      "playlist_url": "https://dawn-art-2a37.braveo.workers.dev",
+      "cookie_url": ""
+    },
+    {
+      "id": 4,
+      "name": "JioTV+",
+      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32BfOcij5y0NkYztgiMZ3AFXmBjXlAIYiuKm2U49BBLqpI4ZWuR92-LA&s=10",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/playlist.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 5,
+      "name": "Airtel TV",
+      "icon_url": "https://indiantelevision.com/wp-content/uploads/2025/11/airtel_digital_tv.png",
+      "playlist_url": "https://sflex.fun/Artl-Digital/playlist.php",
+      "cookie_url": ""
+    },
+    {
+      "id": 6,
+      "name": "ZEE5 INDIA",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRUm9FxiIUCkMKlmd0jsXXFM4cQMuXS3IVlJwfl7haYX_boUachS8Ih-2RdjLGzKp1pp90FpSuRgJrmbPLybm4B5_4MKEVSXv5Sq1JH1pD1GhwVhLlF8z2pz6nG0ZqExTo1U3NJMf8fvwFugFyzzt36mRy0QCnS3MsdFAZbow_E5Rz7ItsjDt9t3m14wU/s1600/zee5india-logo.jpeg",
+      "playlist_url": "https://zee5-tv-rape.livemaxlele.workers.dev/playlist.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 7,
+      "name": "JIO HOTSTAR INDIA",
+      "icon_url": "https://yourimageshare.com/ib/Mo5CMGM2my.png",
+      "playlist_url": "https://ambani-ke-channels-tatti.livemaxlele.workers.dev/playlist.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 8,
+      "name": "SONYLIV INDIA",
+      "icon_url": "https://yourimageshare.com/ib/fhLVQJnanq.png",
+      "playlist_url": "https://sonyliv-50fps-nice.livemaxlele.workers.dev",
+      "cookie_url": ""
+    },
+    {
+      "id": 9,
+      "name": "JioTV+2",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNBWrB2vaq2-YK5REHPb_Y2WLz1VxISmiTzcsX9Y2jDqZ4Bg_X-NUqu11F8THHrcVRWkzajVlgMcGa5cXmdV4DxFsKM3OAeM8HZulF3oLTC6xvtRPahaQipt17MRatriujmYpylkeJiIUZycNB35rq9Rmx98GHe-wxcadglHXv5EE7nYKMymOBgyAZV4Y/s1600/jiotvsss.jpeg",
+      "playlist_url": "http://lodalahsun.com/",
+      "cookie_url": ""
+    },
+    {
+      "id": 10,
+      "name": "JioCinema",
+      "icon_url": "https://static.thearcweb.com/images/PROD/PROD-594ff280-6071-4cd5-85c0-d8be93abbfdb.png",
+      "playlist_url": "https://zeotvyash.streamxlivenow.workers.dev",
+      "cookie_url": ""
+    },
+    {
+      "id": 11,
+      "name": "VZY INDIA",
+      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwExDVukkNzb3EDYvzAFlEfkOJvAM6CxfcZy9gS4od_w&s=10",
+      "playlist_url": "https://vzy-channels-thelka-banega.livemaxlele.workers.dev/playlist.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 12,
+      "name": "Sun NXT",
+      "icon_url": "https://play-lh.googleusercontent.com/x4kBOcfV6zyByJJdlDQENUO8iIre45oCpA0vPr4t5t3cohnXDHnIf1qGZYwEvFYWxlGJ2YiDXmrLLOu8nN2YHQ=w240-h480-rw",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/snnxt",
+      "cookie_url": ""
+    },
+    {
+      "id": 13,
+      "name": "Star Share",
+      "icon_url": "https://storage.googleapis.com/takeapp/media/clskazwgj00010gjxgg9e6lse.jpg",
+      "playlist_url": "http://bosstv.click:8080/#pin=1133#player_api.php?username=75764654543&password=757557556544&action=get_live_streams",
+      "cookie_url": "",
+      "pin": ""
+    },
+    {
+      "id": 14,
+      "name": "OpplexTV",
+      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQayH-wT3qvbBaSEBLczyo2KKtee9Yu-MWh9UkmgPd-KOMr6bW71ty60FVT&s=10",
+      "playlist_url": "http://premiumtvs.space/#pin=1133#player_api.php?username=YqXTywueEV&password=damp2purchase",
+      "cookie_url": ""
+    },
+    {
+      "id": 15,
+      "name": "Live Events 1",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqcymyMkwcA7PlI9w5qZZIN4sw5-wZACLF8gcQvy6nk4EtscFOQgMvx1bYU2T0SzWAbOOIkkSsiQ7uatgbeug4uTptTJmatboz1IAZ6HqC2ALfsv3Bj_zvzlu_KYa5gjeEOuDAdpnfRD04RuQ7T42wBWJIp7Ffma3t9EbPfw8BEgYiibuJs6mcqBXo_ts/s1600/LiveEvents1logo.webp",
+      "playlist_url": "https://jhs-lund.livemaxlele.workers.dev/playlist.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 16,
+      "name": "Live Events 2",
+      "icon_url": "https://img.magnific.com/premium-photo/live-event-announcement-with-bold-text-dynamic-background_1634541-524.jpg?semt=ais_hybrid&w=740&q=80",
+      "playlist_url": "https://event-frost-4a42.latestapk.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 17,
+      "name": "Sports Pro",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGjcoWHrnw0h1KF7RAltVRXs4p6rpcX-6Xg4zwgFBB4wE8_TxDnc-7loPx4QQ0OQU3GjSXn0lNm00u68NvtcpLTT2YNPGqQ-YzO0X7u9AeDSuElJj_gKWdHFk__oTncyiVK-tKxDnfdTkwAscQT4W0h1NmfzuWm2pCaHBunAfvD-fUDsd6ikLlpqJ6vkq6/s1600/sports_pro_logo.png",
+      "playlist_url": "https://raw.githubusercontent.com/sportlive18/Sportlink-wtf/refs/heads/main/Sport.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 18,
+      "name": "Prime Sports",
+      "icon_url": "https://pbs.twimg.com/profile_images/2049865070394392576/GPXgpAD-_400x400.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 19,
+      "name": "Fancode",
+      "icon_url": "https://play-lh.googleusercontent.com/VwwyvMYe8rVhEwAP2MIUliY0ZAwyb41jHzd5RLwvYIm7H4M4ty-kWtLNWsMKRmyqWg4uO0Buw8YhAtuR9effBg",
+      "playlist_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/refs/heads/main/fancode2.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 20,
+      "name": "YET+ TV",
+      "icon_url": "https://yourimageshare.com/ib/zXUqxzMFo3.png",
+      "playlist_url": "https://m3uedit.online/get/1f2f3ab56ec969bed37093223028a102.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 21,
+      "name": "Dangal TV",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSevFgNTk3e7zJrZ4EtHOqgNX64N1XG-HE3BH1Zg1wVYilSpCDIaTYQ2SwiXvdGVoWti5m0hVLpYMz7o3XgqJafiUVcnreinHSQOznsW_ln8CGlEaIGEgHfG49hvQ1IKEbMdVU7VoooD3ZD3BAAQKrl4saOudYQS7cmndzVScBqCR_WPKhcEZHggIWbOA/s1600/dangaltv-logo.jpeg",
+      "playlist_url": "https://pastefy.app/Hs8GmG1R/raw",
+      "cookie_url": ""
+    },
+    {
+      "id": 22,
+      "name": "Sony LIV",
+      "icon_url": "https://cdn.dotpe.in/longtail/store-items/3681248/OUlLVlgQ.jpeg",
+      "playlist_url": "https://slvv-frost-cfdb.braveo.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 23,
+      "name": "ZEE 5",
+      "icon_url": "https://m.media-amazon.com/images/I/51DI1Se1SQL._AC_UF894,1000_QL80_.jpg",
+      "playlist_url": "https://z5so-salad-1bc7.braveo.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 24,
+      "name": "Voot",
+      "icon_url": "https://play-lh.googleusercontent.com/InSOp5thAKQxms_ZZfRVjefSQFX2_WDTR1B03C3zcmxftJUkOWC2c__ciwfFLwxT2G6aRQmjfMV28-tnV6dE0w",
+      "playlist_url": "https://vto-meadow-ecce.braveo.workers.dev/?ab54dt",
+      "cookie_url": ""
+    }
+  ],
+  "livetv_categories": [
+    {
+      "id": 1,
+      "name": "Music",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCTFKw_eoYqKldxwSYDwMxIXQK7ksBZsLCB4AG6rbJI0ncbIy6Z89ofazyZhd_mGGItWR-RjXgqgS89Q2cKwuTXaafh7s8YOBKir8knKO1PrghJU-q5et2aVMOz15cU5RFshmkwOHrADOYoplz06B4vgRbDub57Q0b2hhJziOy5Hf3oY6LL_tUSZj7C4k/s1600/MusicLogo-ct.jpeg",
+      "playlist_url": "https://msc-bread-9abc.kjkg.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 2,
+      "name": "Movies",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsEIeaf_XqhZOx18QjKQ-QzaIrAyNFG0gBOyeJNiDknRpxwTxwhsWOTjQ7YQHwEiVQdOhAvSwN6Rvip_C_Yp2KBWgTTBVylZ0wOuGqQNRe_ww6avO1Q9D2DGA0XVXr786Oosw1rwFf2Fi4m0d4aK3Eu72jqM5ZE0Urqv0ok3H9gCYI6Q0_bJIEkrQMujY/s1600/MoviesLogo-ct.jpeg",
+      "playlist_url": "https://mosv-grass-68d9.kjkg.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 3,
+      "name": "News",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaUalP3rTNG2ewDO82pA_FMQa14gYJFWURNZPeXrHZeLt4lTZvLmKtmgo5_JxmGbVCDfROmeJwtaKYmUHyBHWOqGZ-7Ac8509NJ_IS6KxSJoy7so4lWtRMqFeO5Jj5hKrQ0wqg7EV84_bLWDQASEGe3PFOZmVufW-0yLWrDg-Jw_RdM7-dcO3E_sLXSSE/s1600/NewsLogo-ct.jpeg",
+      "playlist_url": "https://nws-dream-1257.kjkg.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 4,
+      "name": "Sports",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzteEcYpE0xwVk9HEiFR9WxO_a_4lzY9mjYfhFN5YQXPeaPmhvhRG3yDZeezhIQHOD4zj8Rk_ckH5pizdI-SMA4PJiOzWEJT2FCo5cnVp8jv3ur7jcwKB8X8_95S64Omc1g0BDjRiT7f9lojP607ICzeJMVMaU7IQweR3aJMvW9HTgULmOWzQkYs_On9U/s1600/SportsLogo-ct.jpeg",
+      "playlist_url": "https://srpts-river-8dea.kjkg.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 5,
+      "name": "Devotional",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho_x0CvsGD4BTCNDxlLI8-ooFvGOMp-1roAen9hba9QojtUl25xHrujwYhLTEkdopdGBdtI9H1pMrkDqUidKU7rGfFQPqb1t9Q-cuhU7hyphenhyphen8erJj8AvSPGHKa0eERB2YfxDW2ATzSbIh4DQVHZM2A8NXi0Grm9l7czxIU_jG-fjBfuQc69Zh3JbhwpeLPk/s1600/Devotlogo-ct.jpeg",
+      "playlist_url": "https://devt-hill-2b68.kjkg.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 6,
+      "name": "Kids",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcz4-sVonh4LL9J6kLxEhluFz3oxH0aZn3xcboNq1sjf-iqIexqTHrZiN61SFAdLD0YFloPmcsSZDrW5bWlRP-eh4Ca4q_dmxte3g-JlC0n1hYLbLfNZxSHyi1CoIMFgh5UtxKXuIkBQpOKHg1EpeOqCHxeTj7vTmMxw8nxkosyu2mGkH0xW19shs4gc0/s1600/KidsLogo-ct.png",
+      "playlist_url": "https://kdss-hill-e4bb.kjkg.workers.dev/?ab54dt",
+      "cookie_url": ""
+    },
+    {
+      "id": 7,
+      "name": "Entertainment",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAWV1hJs4xn3rTYnfzzP1yaJKu-PzKFgcuBdWso7IBUNLBqO3GdneCGmcG2fFv-z5eiY4VzjhoKX-oaGQAeeR8QOpOOhBq-77f5NvkhXBlXAMXWqD1-Vlfg8boZIsVPd0JY36MBsqET-YAzEHaOaYlvLB8i1uPCrQabut5By8Ps9MW8d7gBzk6IAougSI/s1600/EntertainmentLogo-ct.jpeg",
+      "playlist_url": "https://entrt-base-52a7.kjkg.workers.dev/?ab54dt",
+      "cookie_url": ""
+    }
+  ],
+  "browse_movie_apps": [
+    {
+      "id": 1,
+      "name": "Latest Movies",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS9vE9sOFKuJm_TkLLIAReVyTfJzL1h3EVRuI59UlzP29f3LJChfIfGrxiJc9niSaHRK_EriPxFEGYCHk3QpvOTtP9D8azphw9DzDsN3-_EdXjlhBJD7Nys7dhoYn7IvAo2F__BZIUlqpw51lwYeGd0un2Y0tgTjoQZ16fB7BoCgV3I1iezq1wtOOAMnw/s1600/LatestMoviezbanner.jpg",
+      "playlist_url": "http://bosstv.click:8080/#pin=1133#player_api.php?username=75764654543&password=757557556544&action=get_vod_streams",
+      "cookie_url": "",
+      "pin": ""
+    },
+    {
+      "id": 2,
+      "name": "MovieBox",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRqM82dA-WVRKg_r9YC7E-DEzlac5rAl6ZC__kI-aNkv3DlDqrzC93xlAt1u3mivbury8tvGajc2FMN47FDPlIiUsFkS9XbmPUoAmWFE-4kCLpazVqHLa9PkS26CjvvD_oAKlMvEMNQJUH31DoM2wHGdbqYKhy5vk8SOO9Ua8m8_hYRIQJDJZYcT2Vukw/s1600/movieboxbanner.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/mobbx",
+      "cookie_url": ""
+    },
+    {
+      "id": 3,
+      "name": "Netflix",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb-8sszomB_Dp0_SM5-VW1mKV2cjAk_iekkWiYUqEMF_GEzmBANQesO5Mm-t8VMvm4Sw70UeeNwu_AnT1hsN_RLd91OXNbKJfcsWZzlQXV0P4CptXibElmZveW392wKNB5_edWJvWXCzSFizspUl51hBAJrR3Q3xIXM7juJbrisHIZiA_dO0Hq9q11YL1o/s1600/netflix-logo.png",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/ntfl",
+      "cookie_url": ""
+    },
+    {
+      "id": 4,
+      "name": "Prime Video",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg47RgDH9DXrSWLbTlQZtxNlmPmuyzwtgIn0_ai81LCFZ0BOjHqbg8jAQZlTaEigH-zhC7JBWqd-qCcT_eZgRxxp5HA3kt_2j-MoGb-BMzDl_ta167QXB_1LBp9wr5OYxmEDiSmEodn1mLWMB27cuXk8nSKuj8yACyKJLXT1V1d2MbK5nkXqpj9IIUM8T4J/s1600/primevideo-logo.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/prm",
+      "cookie_url": ""
+    },
+    {
+      "id": 5,
+      "name": "MX Player",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6pmUqs9ciQM7iPJ72pkGloBvvZ6vGODVO45bGtcVuhQvZxt_kajAW8HC9SSR_EnF0WFCVZXceW6UtE98f76fLUbftEquRJTx1wM30cTYbvkYdTPEmZ1J_vp0l8VvOhyphenhyphen4uxMj3qCrSPDiw-G5XK-MyXdfy5EegMvTWYJFwWetsyiDsKL-AUoxQM7AcMHEQ/s1600/mxplayer-logo.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/mxpl",
+      "cookie_url": ""
+    },
+    {
+      "id": 6,
+      "name": "Sony Liv",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFDg47jZ5Fiz0E3aL2TisY6K13vHyweXaIvNF7G-FcY0MCY3WlIW1x-Fu-H9zKU76rSj8MFILtZVMgyaRyyDV1RBvq0H5GWdgqWBhAuzTUTNjvwWyr8LcIanGVg4WSGE9ZQmyKZT9SnXyf001ANhdDukNJebNiVN1Wl2Qli2jx0-Hg9j3ltQid2JCzcvLa/s1600/sonylivbanner.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/slvorg",
+      "cookie_url": ""
+    },
+    {
+      "id": 7,
+      "name": "Disney+",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv2tiPDmIEG59ylTLqMh3H7MO1WzJV-xQm22Zo5YgYJT9Cq1hwWRh5Ige9Emvy-hIDRNrXbxnm9jXUuadCVDZx2V_ISOSE4lBlBwaDjfvbYRjZbNguFX9iOIbPuvsfviS0XlFcB3Tz-_eQVLUmzbpMZ1qbb2xUCOWZ3ozAyBU6eKVhURETj0kOkE0-0yqw/s1600/disneyplus-logo.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/htsr",
+      "cookie_url": ""
+    },
+    {
+      "id": 8,
+      "name": "Jio Hotstar",
+      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN6oMyTk1I9MQHw637eQLkFeBzP7XwAz-h8zwC2QMmh37sugi0ws5r4iU&s=10",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/hstr",
+      "cookie_url": ""
+    },
+    {
+      "id": 9,
+      "name": "ZEE5",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaKcfLLcYBE6z2W09R45yz_-af4sKC4NMeLlhyPkfuj6HArHCh-yhj-kllrbYk9iyfTS0wviVuAQHV8nZu1SjxlBxD2Hp5r9Go9R06g2eskKOl6sEeFY9FhMJPsuoWFdubA6eVdnovv2nE2h4ABGZANTbre_jh74gioAKIxZh5T-sGr5mTKogaMAmfi-p-/s1600/zee5movies-logo.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/zpaach",
+      "cookie_url": ""
+    }
+  ],
+  "movies_categories": [
+    {
+      "id": 1,
+      "name": "Action",
+      "icon_url": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5302/1535302-a-e90748391e0d",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/actn",
+      "cookie_url": ""
+    },
+    {
+      "id": 2,
+      "name": "Crime",
+      "icon_url": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5288/1535288-a-690bac400aa1",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/crmi",
+      "cookie_url": ""
+    },
+    {
+      "id": 4,
+      "name": "Thriller",
+      "icon_url": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5246/1535246-a-27373cc1a222",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/thrlr",
+      "cookie_url": ""
+    },
+    {
+      "id": 5,
+      "name": "Horror",
+      "icon_url": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5279/1535279-a-c92b487cb711",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/hrro",
+      "cookie_url": ""
+    },
+    {
+      "id": 6,
+      "name": "Comedy",
+      "icon_url": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5292/1535292-a-5739f9c84b63",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/cmdy",
+      "cookie_url": ""
+    },
+    {
+      "id": 7,
+      "name": "Hollywood",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg4AKnnKM_rC4S38gLo-g7NbL8s4oCU8rpRAT6bumYY0iZoHUrCJkaT2Cy2ZSWhorx1aPlc7q6oCNd5m8f7omNLuo-Hw0NT2fBPRHmadXpru72yUvsHzHynoocQ3s3SS6wpHuymv8hX9ALDZxv2rR6DM8ASfv8Imb2T3tzyxTjFprVVpPdPw_bSiV1iJ8/s1600/HollywoodPoster.png",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/hllwd",
+      "cookie_url": ""
+    },
+    {
+      "id": 8,
+      "name": "Bollywood",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNFGtlaKJ_Bfy3CFANRAIqGrQhy684ld8qG8WiY-pE-PCGCG15L-y3teJLg49JKwLovkTNTzgqKXFo-XIfzOUXWv4dlTvWQcEHLQjUhstLkccvUa2fVzFsQsUfUd6OkfNM1sZUdlATQK6PdDCb2OBj-rJqvwIx1jYk8OaOqDhj4OuiTJw8Xw_ccqFS7Zo/s1600/BollywoodPoster.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/bllwd",
+      "cookie_url": ""
+    },
+    {
+      "id": 9,
+      "name": "South",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiplHqmbLrbMADO8j-P-yJoqgDz_mWQ-hsIzMQoMyytmmsD17Yy2TjHHEXLCnK2jn-b46ZyeYvHI7hExeilEzKbZRPu-6lN96QSQkDbxcGhA8PC526eTusEZ9MahVOhFF2rBDdSXJgoR-2YSOdXhCKFV1BqSQnZQNlVYbwN65kleR3LOx0qTh5twFDBlH4/s1600/SouthPoster.jpg",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/sth",
+      "cookie_url": ""
+    },
+    {
+      "id": 10,
+      "name": "Romance",
+      "icon_url": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1112/1750239101112-a",
+      "playlist_url": "https://raw.githubusercontent.com/kafankahaniyaan-creator/7684/refs/heads/main/rmce",
+      "cookie_url": ""
+    }
+  ]
+}

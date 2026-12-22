@@ -166,21 +166,21 @@
     {
       "id": 11,
       "name": "VZY India",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYYSgNyPNCJfqhOj3-N1AgI5VSm3O5C-RRFWmwOn3P_ASyPQLGktNLeShs8HMVNnMfRx6AM6RrYFIHvrnyAuvAdzI_3vtfmo0-28qJgFeRc0S75nFfiYR0xdZw2F9E2pmsOP6NrcsyS5lKF0x1zHCzUFHgx4gmspLZVnuGqms7AH-3goX4nf3NILtBflY/s1600/VZYappLogo.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHYlVLUBhLujGbL0TzhXd8FCx9KeZsMMXIixvZ2jWXWVaoU-KdwYVM-Zv9bU7VdMh_qPQWHurwQK2Ot5qlCD4bANYREtyAu4Z157a4IioTpg5SBZe00xJDaqT8xQx8sryTJ96VZxjvI1HDp-BaWknGzxUoWESaFBwyn5YopSAUUhQDOXEkOCDMOVYf_E/s1600/vizzylogo.jpeg",
       "playlist_url": "https://vzz-wave-c3ce.kjkg.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
       "id": 12,
       "name": "Sun NXT",
-      "icon_url": "https://play-lh.googleusercontent.com/x4kBOcfV6zyByJJdlDQENUO8iIre45oCpA0vPr4t5t3cohnXDHnIf1qGZYwEvFYWxlGJ2YiDXmrLLOu8nN2YHQ=w240-h480-rw",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqnCw9kaHHXLavOPzhCcnwLgzIecAMtcBwJH1ens51TDs9Ey1ca77CcsKh8zF5pxJROiJzae9psprNYuIcCuG4TB0P8OTNNchTWRVhq1rHypaOsIGHbR05kPQZMMOzyH6n_0gejFAWEqg6o7Q-EYFWYgObWsDmz2P5_bPpdihyphenhyphenK1hZOO1cLGtJPgpt9ZY/s1600/sunnxtlogo.jpeg",
       "playlist_url": "https://raw.githubusercontent.com/7764453/0102040/refs/heads/main/snnxt",
       "cookie_url": ""
     },
     {
       "id": 13,
       "name": "Star Share",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXjK7jNbPwu_clGi0-7_H5qinbVVwxr3P6fgTrLQ_cD7mtI2LqgGwFLLvPTuWlVb3_aae7RlXC-wTysquVi-fQSpj3LeHdYvqAzIf5kbzUU1JU9SIRPZ9kQTuXChn0hK34Ld9g0bsjUBe1_79rhnfKpNsYl18C4wBIjvTSpw5i_S1NzkTWqIddngrs03o/s1600/StarShareappLogo.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt1VDrpuunmXBnBhEkrha2cOk4YwJqJnScbkcVXksW9cz2b1ZLiTRh-kyYeqVKuTGrL7Qjw7JUk8LzvIYEsospQJDqzJYi0wh1lwtY7M9V64no8bgX0YDHn7CEy_e_8BRBy2CjeQb0I0RgxrfaFlQuelT8SVJGddg4JgRhiZq9LeO1hhzlO7HnCUpnZSY/s1600/starsharelogo.jpeg",
       "playlist_url": "http://bosstv.click:8080/#pin=1133#player_api.php?username=75764654543&password=757557556544&action=get_live_streams",
       "cookie_url": "",
       "pin": ""
@@ -188,7 +188,7 @@
     {
       "id": 14,
       "name": "OpplexTV",
-      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQayH-wT3qvbBaSEBLczyo2KKtee9Yu-MWh9UkmgPd-KOMr6bW71ty60FVT&s=10",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY0rT6I2LezDoG487mL7pAD1G-lBDeH7GTNo8VVdSeGFSxSZaDPcvgMurN2hXj2I8DgoNVOtKuEfi2UMW9v6QnJQ8vLbP3qjIEO-xHr58SLac8yBhPHBhZb2jMMjB7-9Pdb_t-0fpZbsrDDEf6oq0YOz8IURxyWLwHwW7C6GhJbbH2b9EtOIPMgOBpxSc/s1600/opplextvlogo.jpeg",
       "playlist_url": "http://premiumtvs.space/#pin=1133#player_api.php?username=YqXTywueEV&password=damp2purchase",
       "cookie_url": ""
     },
@@ -230,7 +230,7 @@
     {
       "id": 20,
       "name": "YET+ TV",
-      "icon_url": "https://yourimageshare.com/ib/zXUqxzMFo3.png",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhft8n6tQvK1FbML3duL93w73o0P9zmFLX-eUwZSkN-ugeH-DPcrOVSS6sSAndyq-zDQ-0QV6YSph71lPdSuxbOWX1YZjwwjBO2giHQJ6Lj1Q3P1yCXvL7LqTvZ4ia7gt2yhfzTWt4dlL0sJs_SoDYKTYCCEzN_2PDEPbSy7U5svDT7XVccaFbS6dBq-Jo/s1600/yetplustvlogo.jpeg",
       "playlist_url": "https://m3uedit.online/get/1f2f3ab56ec969bed37093223028a102.m3u",
       "cookie_url": ""
     },
@@ -244,21 +244,21 @@
     {
       "id": 22,
       "name": "Sony LIV",
-      "icon_url": "https://cdn.dotpe.in/longtail/store-items/3681248/OUlLVlgQ.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik0u5VV7JMVhMfFhLg65U0619lVK_Q9rPAoSNNL582GcveLLfNl9i9gxT2ECrlYceN3loKGQlLBgdeiO8VcVDEqxaw7ncnNKfoQhiVxx3sl1kLsmWZix9Bvi4oddKHYmynsee7NO4kTmQYSpNx_j-4jWNzw8wdvievzSq5eamcr-aNUJ8Dutdyyd6f0FE/s1600/sonyliv-logo.jpeg",
       "playlist_url": "https://slvv-frost-cfdb.braveo.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
       "id": 23,
       "name": "ZEE 5",
-      "icon_url": "https://m.media-amazon.com/images/I/51DI1Se1SQL._AC_UF894,1000_QL80_.jpg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiabjahQsOvW0mOd9DprJ_UexwyN_XOds93WExMUaEroj-7eyX7dpDdC7fN0d09djFk4CpQdtDeAX2jSP9JxOflT2fkmBVDDP9OpWYByGKTwbWRapSMRd5-S_0ApDf7xRhG2qKoyug5TteXmZ3ApExgHrQr7XKeKenPIHWZbmheSitGruGOyJ1FdXOlNyk/s1600/zee5logo.jpeg",
       "playlist_url": "https://z5so-salad-1bc7.braveo.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
       "id": 24,
       "name": "Voot",
-      "icon_url": "https://play-lh.googleusercontent.com/InSOp5thAKQxms_ZZfRVjefSQFX2_WDTR1B03C3zcmxftJUkOWC2c__ciwfFLwxT2G6aRQmjfMV28-tnV6dE0w",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcsUL2E97kh3gpdXYtxQp9dt22JScu3yjZkJcndSmrpTscbelvrLbSukrxjbP4-13Ec6AQSbngh9VN4jHs7t8rSmdbXfLkTSQ0eDv8tmG8YGoLwbprWxKZosoUK1vudUkqBCpyameRY8cP5z6IQ0t-mxeIIK70BaFkBjfuM3cH74K5MwHEss-57oRnv3I/s1600/voootlogo.jpeg",
       "playlist_url": "https://vto-meadow-ecce.braveo.workers.dev/?ab54dt",
       "cookie_url": ""
     }

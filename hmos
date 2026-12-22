@@ -289,14 +289,14 @@
       "id": 4,
       "name": "Sports",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzteEcYpE0xwVk9HEiFR9WxO_a_4lzY9mjYfhFN5YQXPeaPmhvhRG3yDZeezhIQHOD4zj8Rk_ckH5pizdI-SMA4PJiOzWEJT2FCo5cnVp8jv3ur7jcwKB8X8_95S64Omc1g0BDjRiT7f9lojP607ICzeJMVMaU7IQweR3aJMvW9HTgULmOWzQkYs_On9U/s1600/SportsLogo-ct.jpeg",
-      "playlist_url": "https://srpts-river-8dea.kjkg.workers.dev/?ab54dt",
+      "playlist_url": "https://srpts-river-8dea.kjkg.workers.dev/?key=ab54dt&category=Sports",
       "cookie_url": ""
     },
     {
       "id": 5,
       "name": "Devotional",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho_x0CvsGD4BTCNDxlLI8-ooFvGOMp-1roAen9hba9QojtUl25xHrujwYhLTEkdopdGBdtI9H1pMrkDqUidKU7rGfFQPqb1t9Q-cuhU7hyphenhyphen8erJj8AvSPGHKa0eERB2YfxDW2ATzSbIh4DQVHZM2A8NXi0Grm9l7czxIU_jG-fjBfuQc69Zh3JbhwpeLPk/s1600/Devotlogo-ct.jpeg",
-      "playlist_url": "https://devt-hill-2b68.kjkg.workers.dev/?ab54dt",
+      "playlist_url": "https://devt-hill-2b68.kjkg.workers.dev/?key=ab54dt&category=Devotional",
       "cookie_url": ""
     },
     {

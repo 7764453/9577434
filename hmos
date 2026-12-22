@@ -310,7 +310,7 @@
       "id": 7,
       "name": "Entertainment",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAWV1hJs4xn3rTYnfzzP1yaJKu-PzKFgcuBdWso7IBUNLBqO3GdneCGmcG2fFv-z5eiY4VzjhoKX-oaGQAeeR8QOpOOhBq-77f5NvkhXBlXAMXWqD1-Vlfg8boZIsVPd0JY36MBsqET-YAzEHaOaYlvLB8i1uPCrQabut5By8Ps9MW8d7gBzk6IAougSI/s1600/EntertainmentLogo-ct.jpeg",
-      "playlist_url": "https://entrt-base-52a7.kjkg.workers.dev/?ab54dt",
+      "playlist_url": "https://entrt-base-52a7.kjkg.workers.dev/?key=ab54dt&category=Entertainment",
       "cookie_url": ""
     }
   ],

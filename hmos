@@ -89,7 +89,7 @@
     {
       "id": 2,
       "name": "JioTV",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcvUKR4uGCIEK-Qlawxv6mBi0pvNDa5LpL_oKz-MMv3gqyVy3z-GCM0IFE7JRAoydBoG0cGkDbXCNZPK8Diu3rRj5wBiHavqAFrIoxNAz7UCDmnVU14o5raGuzUuoKMolIsbARxp2mUqtXcRuSuoi4jtSKw0mSfS8nwEurhXj7zbGxqIKbRy8pgQMxkPmc/s1600/JioTV-logo.png",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQVC2ObY3BFiy22YZXKW3I24zylDmPZLNVhRan7MWLqjqh2K-ugkHxX39w9KrvH5Gpp4PdcIV1kXq7tC9kI4CGb_hmslwnF2PdAHAwZ6TP4_fkWvLlQl8Sn3kWlsNUrjxoJhpTZI3kYzEKy-nu-6UuNAxE20XSkY-dvA7SzmoeQ_Aq5R7FRfDj8LIQNnE/s1600/jiotvlogo.jpeg",
       "playlist_url": "https://M3U8PLAYLISTTERMINAL-VIP6.lovable.app/api/playlist",
       "cookie_url": ""
     },
@@ -103,7 +103,7 @@
     {
       "id": 4,
       "name": "JioTV+",
-      "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32BfOcij5y0NkYztgiMZ3AFXmBjXlAIYiuKm2U49BBLqpI4ZWuR92-LA&s=10",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxz5GTnQWfJAc9TrNIelHF40R7OQ4N9RCP1iMzIJ3LGAhiqbCoSwUN5n8WsqZtO2T9mccs2vqGyHIqQ_FfNvK6-dTfOuDxUdZjmghZZrftY-TQ0L8LSmKRhqtQA2bFB1ZkvXTGq1bbayRaLLmRDe7KME14i3LQDWaLdJRfR0GUa55lXXrEl4Sqcoirl98/s1600/jiotvplus.jpeg",
       "playlist_url": "https://raw.githubusercontent.com/7764453/0102010/refs/heads/main/playlist.m3u",
       "cookie_url": ""
     },
@@ -138,28 +138,28 @@
     {
       "id": 7,
       "name": "Jio Hotstar India",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUL5MKxAr6lD2n_OzXcbbXybcSQt0I1EVMTu_9udf1WPoiJoam999sK8xHfTGu3Rtf0XzFeVfstvv_I7QNXaoF4DLDrs9pO7Q7LZ1Buu9pEu4Y_odwQQlNtALHFb83muFg_hhj9hJXzWIs60G8z1zpOgblmNoUCvTVyZUvl2UgfHJLvbpN9lZwPpgHxe8/s1600/hotstarindia-logo.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ_vZ0SBNzZBu0OJFvhPiKXCiRAX3yFizxwuXq_cK8vs9Tl_Ygp3UwtNglGK1oKKcMp6yUeawbIWqPKLn7iBhE2x07j8J1z_hyphenhyphenOuVXoqTSf2A8dXsKj4DU0A7SKonGlSX3bkWda3BlgXB_h6C5AWK7cKC1fedjkriB2nBmyFiUdthoHrovnSza6F_oaIQ/s1600/jiohotstaaarlogo.jpeg",
       "playlist_url": "https://ambani-ke-channels-tatti.masalathelka.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
     {
       "id": 8,
       "name": "SonyLIV India",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqtYngnObD9w3vuJZluI30TmXwK6XGV2KR59uKfWyzGXWO56qVSMsxyXbnBW0nogjZ4QhH1eEvhElz00AF8ca7uwqnWEFmhHM_B5YtwQd9De1oU7aY5ANUzcWVPe5CeMXy8kMsGSz4M9BQeKwuLL_kjV0TnELB6XPc0YDlvrdWOSecdaOUDa3L41FHImU/s1600/SonyLIV-indialogo.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizFbxP7_ULR8youJvPjpxw5I36bL8uvzk9tnWul41ju_xtYQ1riqL_KmBDXcNLd-pRoz2roIE0AyPsQr254HPsb00gtpP46Ic0v7QIXN9TQ24tmBSD86-RZSdFCiLOP-M2MIjpdno76RqZoves7EouGA-bTKRf5KKblYhp4ncu0Mq470_r-wIPEHKK6M0/s1600/sonylivvlogo.jpeg",
       "playlist_url": "https://sonyliv-50fps-nice.masalathelka.workers.dev",
       "cookie_url": ""
     },
     {
       "id": 9,
       "name": "JioTV+2",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNBWrB2vaq2-YK5REHPb_Y2WLz1VxISmiTzcsX9Y2jDqZ4Bg_X-NUqu11F8THHrcVRWkzajVlgMcGa5cXmdV4DxFsKM3OAeM8HZulF3oLTC6xvtRPahaQipt17MRatriujmYpylkeJiIUZycNB35rq9Rmx98GHe-wxcadglHXv5EE7nYKMymOBgyAZV4Y/s1600/jiotvsss.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPpmSvcNkbb7kPV4PLXuH55DQAkXPr9rRKSheKJwzxfRrQbqs3GQdEKz91MvRRgSXCKqA8ArPmA7tbaTW0LFfJ7YX-SewSiafuIQnsTZlYUtdNvo1gtO2h7X1TddczzuKA1bRsE4f_kuQ6J3YOLbriOHDIrgWn2CYQ-i5TPfdf-TuXrLNVjNl_IOQFXzE/s1600/jiotvplustwo.jpeg",
       "playlist_url": "http://lodalahsun.com/",
       "cookie_url": ""
     },
     {
       "id": 10,
       "name": "JioCinema",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh75IErwgFTR-bsKdN2hsi7CNGWwke6L38IRzhLvs9cKzs3ipoWVWPvYiIC3wJgUpABuIxCIZXPG5Do4_BbbLx5OQgRKWFtT1-W2t2F-jxRrWc8eYN2HyccNf_EqPYH9OtU7CBDotUcOxzgbfcpehc4YHmfjlZgcpZDJuN_44NOkh_sGd_2tNETD7d4ACM/s1600/JioCinemaaLogo.jpeg",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUnt-8740xISUDaOQAr2Ol6vje1QMKUQPXyxe9T0PLMYiB2CJrkCrm9ZuzRs2R9wKm0cV1iKXWIqI7gmWsj7CK-iZW1rg7VpaU620dz1WLNZ0lDHF2HbRjf2cXTrWIuOMWDdOz0qf6dJrtHSIqo2lCgIINzYcvDAoqlZgx5dEEiGXvnPXQkDtS1f8sRGM/s1600/Jiocinemaaalogo.jpeg",
       "playlist_url": "https://zeotvyash.streamxlivenow.workers.dev",
       "cookie_url": ""
     },

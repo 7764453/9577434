@@ -60,7 +60,7 @@
       "id": 7,
       "title": "Hunchback 2026",
       "image_url": "https://www.heavenofhorror.com/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-Netflix.jpg",
-      "stream_url": "http://160.187.56.254:8096/emby/videos/481279/stream.mkv?api_key=2dafcc1f91a24f7bb0fbf16b8836ca40&Static=true&MediaSourceId=mediasource_481279&DeviceId=335ca08d-91ee-4e7e-9e98-922c74e0469a",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/480801/stream.mkv?api_key=2dafcc1f91a24f7bb0fbf16b8836ca40&Static=true&MediaSourceId=mediasource_480801&DeviceId=335ca08d-91ee-4e7e-9e98-922c74e0469a",
       "cookie_url": ""
     },
     {
@@ -74,7 +74,7 @@
       "id": 9,
       "title": "In a Holidaze",
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5aqyPgQWUXOZ36xQWOw_QJF_YUsre9w8xE85hTYwO4_3OssmEJXIZdnwf&s=10",
-      "stream_url": "http://160.187.56.254:8096/emby/videos/482523/stream.mkv?api_key=2dafcc1f91a24f7bb0fbf16b8836ca40&Static=true&MediaSourceId=mediasource_482523&DeviceId=335ca08d-91ee-4e7e-9e98-922c74e0469a",
+      "stream_url": "http://160.187.56.254:8096/emby/videos/482149/stream.mkv?api_key=2dafcc1f91a24f7bb0fbf16b8836ca40&Static=true&MediaSourceId=mediasource_482149&DeviceId=335ca08d-91ee-4e7e-9e98-922c74e0469a",
       "cookie_url": ""
     }
   ],

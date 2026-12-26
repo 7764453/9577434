@@ -90,7 +90,7 @@
       "id": 2,
       "name": "JioTV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQVC2ObY3BFiy22YZXKW3I24zylDmPZLNVhRan7MWLqjqh2K-ugkHxX39w9KrvH5Gpp4PdcIV1kXq7tC9kI4CGb_hmslwnF2PdAHAwZ6TP4_fkWvLlQl8Sn3kWlsNUrjxoJhpTZI3kYzEKy-nu-6UuNAxE20XSkY-dvA7SzmoeQ_Aq5R7FRfDj8LIQNnE/s1600/jiotvlogo.jpeg",
-      "playlist_url": "https://M3U8PLAYLISTTERMINAL-VIP6.lovable.app/api/playlist",
+      "playlist_url": "https://raw.githubusercontent.com/7764453/0102011/refs/heads/main/playlist.m3u",
       "cookie_url": ""
     },
     {

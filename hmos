@@ -109,76 +109,76 @@
     },
     {
       "id": 5,
-      "name": "Airtel TV",
-      "icon_url": "https://indiantelevision.com/wp-content/uploads/2025/11/airtel_digital_tv.png",
-      "playlist_url": "https://sflex.fun/Artl-Digital/playlist.php",
-      "cookie_url": ""
-    },
-    {
-      "id": 6,
-      "name": "DishTV",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdQ1J4R02X85PsUM_WrC7DUIQYbLzlhfIHjRhYvd8-NJolDAY8n-EJvbI4046jSpCZaFbsXDfMdA7sgUaoiVwYr0AeUTF3MHhq77ZhtLffHE2EedpI05Ms0h7aaMF5Ii_vlOJ3bc9Vpy2_35qqTV2DMUWvDpGSf-Dp2xUEkKo2E8826shyVBYUs_j2qD4/s1600/dishtvlogo.png",
-      "playlist_url": "https://sflex.live/SFlex-Vzy/playlist.php",
-      "cookie_url": ""
-    },
-    {
-      "id": 6,
-      "name": "SamsungTV",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhja2XE-GBqirOALrSqbRPwWd4t2LZ_QvFN5Y6rq1GcAmVWkE-gq-zoE4qIW3XA-9kcMAcfIER9yEwPLDQC3ouclM3G6FB7AbobDURHXGb0j4TnYg1t_yT9d5p6sM0EOZL0abGu7AlbTqO2cVKt8k2W51pYQ9Gj-4UWjBb6wZRnB_t0JRSQ4ga4swHMnFU/s1600/samsungtvlogo.png",
-      "playlist_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
-      "cookie_url": ""
-    },
-    {
-      "id": 6,
-      "name": "ZEE5 India",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRUm9FxiIUCkMKlmd0jsXXFM4cQMuXS3IVlJwfl7haYX_boUachS8Ih-2RdjLGzKp1pp90FpSuRgJrmbPLybm4B5_4MKEVSXv5Sq1JH1pD1GhwVhLlF8z2pz6nG0ZqExTo1U3NJMf8fvwFugFyzzt36mRy0QCnS3MsdFAZbow_E5Rz7ItsjDt9t3m14wU/s1600/zee5india-logo.jpeg",
-      "playlist_url": "https://zee5-tv-rape.masalathelka.workers.dev/playlist.m3u",
-      "cookie_url": ""
-    },
-    {
-      "id": 7,
-      "name": "Jio Hotstar India",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ_vZ0SBNzZBu0OJFvhPiKXCiRAX3yFizxwuXq_cK8vs9Tl_Ygp3UwtNglGK1oKKcMp6yUeawbIWqPKLn7iBhE2x07j8J1z_hyphenhyphenOuVXoqTSf2A8dXsKj4DU0A7SKonGlSX3bkWda3BlgXB_h6C5AWK7cKC1fedjkriB2nBmyFiUdthoHrovnSza6F_oaIQ/s1600/jiohotstaaarlogo.jpeg",
-      "playlist_url": "https://ambani-ke-channels-tatti.masalathelka.workers.dev/playlist.m3u",
-      "cookie_url": ""
-    },
-    {
-      "id": 8,
-      "name": "SonyLIV India",
-      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizFbxP7_ULR8youJvPjpxw5I36bL8uvzk9tnWul41ju_xtYQ1riqL_KmBDXcNLd-pRoz2roIE0AyPsQr254HPsb00gtpP46Ic0v7QIXN9TQ24tmBSD86-RZSdFCiLOP-M2MIjpdno76RqZoves7EouGA-bTKRf5KKblYhp4ncu0Mq470_r-wIPEHKK6M0/s1600/sonylivvlogo.jpeg",
-      "playlist_url": "https://sonyliv-50fps-nice.masalathelka.workers.dev",
-      "cookie_url": ""
-    },
-    {
-      "id": 9,
       "name": "JioTV+2",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPpmSvcNkbb7kPV4PLXuH55DQAkXPr9rRKSheKJwzxfRrQbqs3GQdEKz91MvRRgSXCKqA8ArPmA7tbaTW0LFfJ7YX-SewSiafuIQnsTZlYUtdNvo1gtO2h7X1TddczzuKA1bRsE4f_kuQ6J3YOLbriOHDIrgWn2CYQ-i5TPfdf-TuXrLNVjNl_IOQFXzE/s1600/jiotvplustwo.jpeg",
       "playlist_url": "https://premiumplugx.live/jiotv/playlist.php",
       "cookie_url": ""
     },
     {
-      "id": 10,
-      "name": "JioCinema",
+      "id": 6,
+      "name": "Jio Cinema",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUnt-8740xISUDaOQAr2Ol6vje1QMKUQPXyxe9T0PLMYiB2CJrkCrm9ZuzRs2R9wKm0cV1iKXWIqI7gmWsj7CK-iZW1rg7VpaU620dz1WLNZ0lDHF2HbRjf2cXTrWIuOMWDdOz0qf6dJrtHSIqo2lCgIINzYcvDAoqlZgx5dEEiGXvnPXQkDtS1f8sRGM/s1600/Jiocinemaaalogo.jpeg",
       "playlist_url": "https://zeotvyash.streamxlivenow.workers.dev",
       "cookie_url": ""
     },
     {
+      "id": 7,
+      "name": "Jio Hotstar",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ_vZ0SBNzZBu0OJFvhPiKXCiRAX3yFizxwuXq_cK8vs9Tl_Ygp3UwtNglGK1oKKcMp6yUeawbIWqPKLn7iBhE2x07j8J1z_hyphenhyphenOuVXoqTSf2A8dXsKj4DU0A7SKonGlSX3bkWda3BlgXB_h6C5AWK7cKC1fedjkriB2nBmyFiUdthoHrovnSza6F_oaIQ/s1600/jiohotstaaarlogo.jpeg",
+      "playlist_url": "https://ambani-ke-channels-tatti.masalathelka.workers.dev/playlist.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 8,
+      "name": "Airtel TV",
+      "icon_url": "https://indiantelevision.com/wp-content/uploads/2025/11/airtel_digital_tv.png",
+      "playlist_url": "https://sflex.fun/Artl-Digital/playlist.php",
+      "cookie_url": ""
+    },
+    {
+      "id": 9,
+      "name": "DishTV",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdQ1J4R02X85PsUM_WrC7DUIQYbLzlhfIHjRhYvd8-NJolDAY8n-EJvbI4046jSpCZaFbsXDfMdA7sgUaoiVwYr0AeUTF3MHhq77ZhtLffHE2EedpI05Ms0h7aaMF5Ii_vlOJ3bc9Vpy2_35qqTV2DMUWvDpGSf-Dp2xUEkKo2E8826shyVBYUs_j2qD4/s1600/dishtvlogo.png",
+      "playlist_url": "https://sflex.live/SFlex-Vzy/playlist.php",
+      "cookie_url": ""
+    },
+    {
+      "id": 10,
+      "name": "SamsungTV",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhja2XE-GBqirOALrSqbRPwWd4t2LZ_QvFN5Y6rq1GcAmVWkE-gq-zoE4qIW3XA-9kcMAcfIER9yEwPLDQC3ouclM3G6FB7AbobDURHXGb0j4TnYg1t_yT9d5p6sM0EOZL0abGu7AlbTqO2cVKt8k2W51pYQ9Gj-4UWjBb6wZRnB_t0JRSQ4ga4swHMnFU/s1600/samsungtvlogo.png",
+      "playlist_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
+      "cookie_url": ""
+    },
+    {
       "id": 11,
+      "name": "ZEE5 India",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRUm9FxiIUCkMKlmd0jsXXFM4cQMuXS3IVlJwfl7haYX_boUachS8Ih-2RdjLGzKp1pp90FpSuRgJrmbPLybm4B5_4MKEVSXv5Sq1JH1pD1GhwVhLlF8z2pz6nG0ZqExTo1U3NJMf8fvwFugFyzzt36mRy0QCnS3MsdFAZbow_E5Rz7ItsjDt9t3m14wU/s1600/zee5india-logo.jpeg",
+      "playlist_url": "https://zee5-tv-rape.masalathelka.workers.dev/playlist.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 12,
+      "name": "SonyLIV India",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizFbxP7_ULR8youJvPjpxw5I36bL8uvzk9tnWul41ju_xtYQ1riqL_KmBDXcNLd-pRoz2roIE0AyPsQr254HPsb00gtpP46Ic0v7QIXN9TQ24tmBSD86-RZSdFCiLOP-M2MIjpdno76RqZoves7EouGA-bTKRf5KKblYhp4ncu0Mq470_r-wIPEHKK6M0/s1600/sonylivvlogo.jpeg",
+      "playlist_url": "https://sonyliv-50fps-nice.masalathelka.workers.dev",
+      "cookie_url": ""
+    },
+    {
+      "id": 13,
       "name": "VZY India",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHYlVLUBhLujGbL0TzhXd8FCx9KeZsMMXIixvZ2jWXWVaoU-KdwYVM-Zv9bU7VdMh_qPQWHurwQK2Ot5qlCD4bANYREtyAu4Z157a4IioTpg5SBZe00xJDaqT8xQx8sryTJ96VZxjvI1HDp-BaWknGzxUoWESaFBwyn5YopSAUUhQDOXEkOCDMOVYf_E/s1600/vizzylogo.jpeg",
       "playlist_url": "https://vzz-wave-c3ce.nhjhj.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
-      "id": 12,
+      "id": 14,
       "name": "Sun NXT",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqnCw9kaHHXLavOPzhCcnwLgzIecAMtcBwJH1ens51TDs9Ey1ca77CcsKh8zF5pxJROiJzae9psprNYuIcCuG4TB0P8OTNNchTWRVhq1rHypaOsIGHbR05kPQZMMOzyH6n_0gejFAWEqg6o7Q-EYFWYgObWsDmz2P5_bPpdihyphenhyphenK1hZOO1cLGtJPgpt9ZY/s1600/sunnxtlogo.jpeg",
       "playlist_url": "https://raw.githubusercontent.com/7764453/0102040/refs/heads/main/snnxt",
       "cookie_url": ""
     },
     {
-      "id": 13,
+      "id": 15,
       "name": "Star Share",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt1VDrpuunmXBnBhEkrha2cOk4YwJqJnScbkcVXksW9cz2b1ZLiTRh-kyYeqVKuTGrL7Qjw7JUk8LzvIYEsospQJDqzJYi0wh1lwtY7M9V64no8bgX0YDHn7CEy_e_8BRBy2CjeQb0I0RgxrfaFlQuelT8SVJGddg4JgRhiZq9LeO1hhzlO7HnCUpnZSY/s1600/starsharelogo.jpeg",
       "playlist_url": "http://bosstv.click:8080/#pin=1133#player_api.php?username=75764654543&password=757557556544&action=get_live_streams",
@@ -186,77 +186,77 @@
       "pin": ""
     },
     {
-      "id": 14,
+      "id": 16,
       "name": "OpplexTV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY0rT6I2LezDoG487mL7pAD1G-lBDeH7GTNo8VVdSeGFSxSZaDPcvgMurN2hXj2I8DgoNVOtKuEfi2UMW9v6QnJQ8vLbP3qjIEO-xHr58SLac8yBhPHBhZb2jMMjB7-9Pdb_t-0fpZbsrDDEf6oq0YOz8IURxyWLwHwW7C6GhJbbH2b9EtOIPMgOBpxSc/s1600/opplextvlogo.jpeg",
       "playlist_url": "http://premiumtvs.space/#pin=1133#player_api.php?username=YqXTywueEV&password=damp2purchase",
       "cookie_url": ""
     },
     {
-      "id": 15,
+      "id": 17,
       "name": "Live Events 1",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqcymyMkwcA7PlI9w5qZZIN4sw5-wZACLF8gcQvy6nk4EtscFOQgMvx1bYU2T0SzWAbOOIkkSsiQ7uatgbeug4uTptTJmatboz1IAZ6HqC2ALfsv3Bj_zvzlu_KYa5gjeEOuDAdpnfRD04RuQ7T42wBWJIp7Ffma3t9EbPfw8BEgYiibuJs6mcqBXo_ts/s1600/LiveEvents1logo.webp",
       "playlist_url": "https://jhs-lund.masalathelka.workers.dev/playlist.m3u",
       "cookie_url": ""
     },
     {
-      "id": 16,
+      "id": 18,
       "name": "Live Events 2",
       "icon_url": "https://img.magnific.com/premium-photo/live-event-announcement-with-bold-text-dynamic-background_1634541-524.jpg?semt=ais_hybrid&w=740&q=80",
       "playlist_url": "https://event-frost-4a42.latestapk.workers.dev/?ab54dt",
       "cookie_url": ""
     },
     {
-      "id": 17,
+      "id": 19,
       "name": "Sports Pro",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGjcoWHrnw0h1KF7RAltVRXs4p6rpcX-6Xg4zwgFBB4wE8_TxDnc-7loPx4QQ0OQU3GjSXn0lNm00u68NvtcpLTT2YNPGqQ-YzO0X7u9AeDSuElJj_gKWdHFk__oTncyiVK-tKxDnfdTkwAscQT4W0h1NmfzuWm2pCaHBunAfvD-fUDsd6ikLlpqJ6vkq6/s1600/sports_pro_logo.png",
       "playlist_url": "https://raw.githubusercontent.com/sportlive18/Sportlink-wtf/refs/heads/main/Sport.m3u",
       "cookie_url": ""
     },
     {
-      "id": 18,
+      "id": 20,
       "name": "Prime Sports",
       "icon_url": "https://pbs.twimg.com/profile_images/2049865070394392576/GPXgpAD-_400x400.jpg",
       "playlist_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u",
       "cookie_url": ""
     },
     {
-      "id": 19,
+      "id": 21,
       "name": "Fancode",
       "icon_url": "https://play-lh.googleusercontent.com/VwwyvMYe8rVhEwAP2MIUliY0ZAwyb41jHzd5RLwvYIm7H4M4ty-kWtLNWsMKRmyqWg4uO0Buw8YhAtuR9effBg",
       "playlist_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/refs/heads/main/fancode2.m3u",
       "cookie_url": ""
     },
     {
-      "id": 20,
+      "id": 22,
       "name": "YET+ TV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhft8n6tQvK1FbML3duL93w73o0P9zmFLX-eUwZSkN-ugeH-DPcrOVSS6sSAndyq-zDQ-0QV6YSph71lPdSuxbOWX1YZjwwjBO2giHQJ6Lj1Q3P1yCXvL7LqTvZ4ia7gt2yhfzTWt4dlL0sJs_SoDYKTYCCEzN_2PDEPbSy7U5svDT7XVccaFbS6dBq-Jo/s1600/yetplustvlogo.jpeg",
       "playlist_url": "https://m3uedit.online/get/1f2f3ab56ec969bed37093223028a102.m3u",
       "cookie_url": ""
     },
     {
-      "id": 21,
+      "id": 23,
       "name": "Dangal TV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSevFgNTk3e7zJrZ4EtHOqgNX64N1XG-HE3BH1Zg1wVYilSpCDIaTYQ2SwiXvdGVoWti5m0hVLpYMz7o3XgqJafiUVcnreinHSQOznsW_ln8CGlEaIGEgHfG49hvQ1IKEbMdVU7VoooD3ZD3BAAQKrl4saOudYQS7cmndzVScBqCR_WPKhcEZHggIWbOA/s1600/dangaltv-logo.jpeg",
       "playlist_url": "https://pastefy.app/Hs8GmG1R/raw",
       "cookie_url": ""
     },
     {
-      "id": 22,
+      "id": 24,
       "name": "ZEE 5",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiabjahQsOvW0mOd9DprJ_UexwyN_XOds93WExMUaEroj-7eyX7dpDdC7fN0d09djFk4CpQdtDeAX2jSP9JxOflT2fkmBVDDP9OpWYByGKTwbWRapSMRd5-S_0ApDf7xRhG2qKoyug5TteXmZ3ApExgHrQr7XKeKenPIHWZbmheSitGruGOyJ1FdXOlNyk/s1600/zee5logo.jpeg",
       "playlist_url": "https://zgkftr.gamerf.workers.dev/?key=ab54dt&search=Zee,%26",
       "cookie_url": ""
     },
     {
-      "id": 23,
+      "id": 25,
       "name": "Sony LIV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik0u5VV7JMVhMfFhLg65U0619lVK_Q9rPAoSNNL582GcveLLfNl9i9gxT2ECrlYceN3loKGQlLBgdeiO8VcVDEqxaw7ncnNKfoQhiVxx3sl1kLsmWZix9Bvi4oddKHYmynsee7NO4kTmQYSpNx_j-4jWNzw8wdvievzSq5eamcr-aNUJ8Dutdyyd6f0FE/s1600/sonyliv-logo.jpeg",
       "playlist_url": "https://svlkg.gamerf.workers.dev/?key=ab54dt&search=Sony,Set",
       "cookie_url": ""
     },
     {
-      "id": 24,
+      "id": 26,
       "name": "Voot",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcsUL2E97kh3gpdXYtxQp9dt22JScu3yjZkJcndSmrpTscbelvrLbSukrxjbP4-13Ec6AQSbngh9VN4jHs7t8rSmdbXfLkTSQ0eDv8tmG8YGoLwbprWxKZosoUK1vudUkqBCpyameRY8cP5z6IQ0t-mxeIIK70BaFkBjfuM3cH74K5MwHEss-57oRnv3I/s1600/voootlogo.jpeg",
       "playlist_url": "https://vitogff.gamerf.workers.dev/?key=ab54dt&search=Colors,MTV,Nick,Sonic",

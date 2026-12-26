@@ -90,21 +90,21 @@
       "id": 2,
       "name": "JioTV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQVC2ObY3BFiy22YZXKW3I24zylDmPZLNVhRan7MWLqjqh2K-ugkHxX39w9KrvH5Gpp4PdcIV1kXq7tC9kI4CGb_hmslwnF2PdAHAwZ6TP4_fkWvLlQl8Sn3kWlsNUrjxoJhpTZI3kYzEKy-nu-6UuNAxE20XSkY-dvA7SzmoeQ_Aq5R7FRfDj8LIQNnE/s1600/jiotvlogo.jpeg",
-      "playlist_url": "https://raw.githubusercontent.com/7764453/0102011/refs/heads/main/playlist.m3u",
+      "playlist_url": "https://raw.githubusercontent.com/7764453/0102012/refs/heads/main/playlist.m3u",
       "cookie_url": ""
     },
     {
       "id": 3,
       "name": "JioSTB",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhigW6T29w8bwG0b8b_MxxMbCxcKvSZicWyq1lYUk4BIvUD0KfhtwHFpBNtdUaHjQBgkdIgnYagmBBGwl-GAuCzm7DnyqG-4AdvR9k8J3uBcgLlx0IyX2P8YcmHsu8vW_ZnrKPqymmMBQYcIxhaBRbwtLZVQ9rNG0hn8XxcZ4yP9EQllkEB2ONM217Lx1Q/s1600/jiostblogo.jpg",
-      "playlist_url": "https://raw.githubusercontent.com/7764453/0102012/refs/heads/main/playlist.m3u",
+      "playlist_url": "http://sflex.live/Sflex-Jio/ZioTvPlus.php",
       "cookie_url": ""
     },
     {
       "id": 4,
       "name": "JioTV+",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxz5GTnQWfJAc9TrNIelHF40R7OQ4N9RCP1iMzIJ3LGAhiqbCoSwUN5n8WsqZtO2T9mccs2vqGyHIqQ_FfNvK6-dTfOuDxUdZjmghZZrftY-TQ0L8LSmKRhqtQA2bFB1ZkvXTGq1bbayRaLLmRDe7KME14i3LQDWaLdJRfR0GUa55lXXrEl4Sqcoirl98/s1600/jiotvplus.jpeg",
-      "playlist_url": "https://raw.githubusercontent.com/7764453/0102010/refs/heads/main/playlist.m3u",
+      "playlist_url": "https://raw.githubusercontent.com/7764453/0102011/refs/heads/main/playlist.m3u",
       "cookie_url": ""
     },
     {

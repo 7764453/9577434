@@ -5,7 +5,7 @@
   "show_billboard": true,
   "show_telegram_join": true,
   "telegram_link": "https://t.me/+gNBZy6GYAylkMDI1",
-  "telegram_show_on_usage": 4,
+  "telegram_show_on_usage": 1,
   "telegram_title": "Join Our Telegram Channel",
   "telegram_message": "Latest updates, new servers aur fixes ke liye hamara Telegram channel join karein.",
   "telegram_button_text": "Join Now",

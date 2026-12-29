@@ -214,63 +214,70 @@
       "cookie_url": ""
     },
     {
-      "id": 19,
+      "id": 20,
       "name": "Willow TV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkeLhjfx6TY8FtMl0Xjl-jjNshyzHr9neMUjgcrF8M45pdRJd2O8bzTfIGSzSGEn91lLLohlysB91XLG7mEi1hIMBfeZJQkjw-YrXAy-yeA4uUiJRscawYiI5dXZcxZ70Uv_Oak4WDmfyhfcGwnKcShf7-hjojrD3VDDPfH-4cLPAr6XcOyByXSkaFx8c/s1600/WillowTVlogo.jpeg",
       "playlist_url": "https://raw.githubusercontent.com/7764453/world/refs/heads/main/wlwt",
       "cookie_url": ""
     },
     {
-      "id": 20,
+      "id": 21,
       "name": "Sports Pro",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGjcoWHrnw0h1KF7RAltVRXs4p6rpcX-6Xg4zwgFBB4wE8_TxDnc-7loPx4QQ0OQU3GjSXn0lNm00u68NvtcpLTT2YNPGqQ-YzO0X7u9AeDSuElJj_gKWdHFk__oTncyiVK-tKxDnfdTkwAscQT4W0h1NmfzuWm2pCaHBunAfvD-fUDsd6ikLlpqJ6vkq6/s1600/sports_pro_logo.png",
       "playlist_url": "https://raw.githubusercontent.com/sportlive18/Sportlink-wtf/refs/heads/main/Sport.m3u",
       "cookie_url": ""
     },
     {
-      "id": 21,
+      "id": 22,
       "name": "Prime Sports",
       "icon_url": "https://pbs.twimg.com/profile_images/2049865070394392576/GPXgpAD-_400x400.jpg",
       "playlist_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u",
       "cookie_url": ""
     },
     {
-      "id": 22,
+      "id": 23,
       "name": "Fancode",
       "icon_url": "https://play-lh.googleusercontent.com/VwwyvMYe8rVhEwAP2MIUliY0ZAwyb41jHzd5RLwvYIm7H4M4ty-kWtLNWsMKRmyqWg4uO0Buw8YhAtuR9effBg",
       "playlist_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/refs/heads/main/fancode2.m3u",
       "cookie_url": ""
     },
     {
-      "id": 23,
+      "id": 24,
       "name": "YET+ TV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhft8n6tQvK1FbML3duL93w73o0P9zmFLX-eUwZSkN-ugeH-DPcrOVSS6sSAndyq-zDQ-0QV6YSph71lPdSuxbOWX1YZjwwjBO2giHQJ6Lj1Q3P1yCXvL7LqTvZ4ia7gt2yhfzTWt4dlL0sJs_SoDYKTYCCEzN_2PDEPbSy7U5svDT7XVccaFbS6dBq-Jo/s1600/yetplustvlogo.jpeg",
       "playlist_url": "https://m3uedit.online/get/1f2f3ab56ec969bed37093223028a102.m3u",
       "cookie_url": ""
     },
     {
-      "id": 24,
+      "id": 25,
+      "name": "Nepal Net TV",
+      "icon_url": "https://play-lh.googleusercontent.com/fB_eswCAiBb1dbcKs9SNDKfD6WEjAZavD0kyNH1AaB9emRGqzfTsJneHdggdMS9nrnOL5qZCsJbnTOd-aoKJgQ=w240-h480-rw",
+      "playlist_url": "https://sapkotaprabesh.github.io/tv/nettv.m3u",
+      "cookie_url": ""
+    },
+    {
+      "id": 26,
       "name": "Dangal TV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSevFgNTk3e7zJrZ4EtHOqgNX64N1XG-HE3BH1Zg1wVYilSpCDIaTYQ2SwiXvdGVoWti5m0hVLpYMz7o3XgqJafiUVcnreinHSQOznsW_ln8CGlEaIGEgHfG49hvQ1IKEbMdVU7VoooD3ZD3BAAQKrl4saOudYQS7cmndzVScBqCR_WPKhcEZHggIWbOA/s1600/dangaltv-logo.jpeg",
       "playlist_url": "https://pastefy.app/Hs8GmG1R/raw",
       "cookie_url": ""
     },
     {
-      "id": 25,
+      "id": 27,
       "name": "ZEE 5",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiabjahQsOvW0mOd9DprJ_UexwyN_XOds93WExMUaEroj-7eyX7dpDdC7fN0d09djFk4CpQdtDeAX2jSP9JxOflT2fkmBVDDP9OpWYByGKTwbWRapSMRd5-S_0ApDf7xRhG2qKoyug5TteXmZ3ApExgHrQr7XKeKenPIHWZbmheSitGruGOyJ1FdXOlNyk/s1600/zee5logo.jpeg",
       "playlist_url": "https://zgkftr.gamerf.workers.dev/?key=ab54dt&search=Zee,%26",
       "cookie_url": ""
     },
     {
-      "id": 26,
+      "id": 28,
       "name": "Sony LIV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik0u5VV7JMVhMfFhLg65U0619lVK_Q9rPAoSNNL582GcveLLfNl9i9gxT2ECrlYceN3loKGQlLBgdeiO8VcVDEqxaw7ncnNKfoQhiVxx3sl1kLsmWZix9Bvi4oddKHYmynsee7NO4kTmQYSpNx_j-4jWNzw8wdvievzSq5eamcr-aNUJ8Dutdyyd6f0FE/s1600/sonyliv-logo.jpeg",
       "playlist_url": "https://svlkg.gamerf.workers.dev/?key=ab54dt&search=Sony,Set",
       "cookie_url": ""
     },
     {
-      "id": 27,
+      "id": 29,
       "name": "Voot",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcsUL2E97kh3gpdXYtxQp9dt22JScu3yjZkJcndSmrpTscbelvrLbSukrxjbP4-13Ec6AQSbngh9VN4jHs7t8rSmdbXfLkTSQ0eDv8tmG8YGoLwbprWxKZosoUK1vudUkqBCpyameRY8cP5z6IQ0t-mxeIIK70BaFkBjfuM3cH74K5MwHEss-57oRnv3I/s1600/voootlogo.jpeg",
       "playlist_url": "https://vitogff.gamerf.workers.dev/?key=ab54dt&search=Colors,MTV,Nick,Sonic",

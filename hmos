@@ -196,7 +196,7 @@
       "id": 17,
       "name": "OpplexTV",
       "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY0rT6I2LezDoG487mL7pAD1G-lBDeH7GTNo8VVdSeGFSxSZaDPcvgMurN2hXj2I8DgoNVOtKuEfi2UMW9v6QnJQ8vLbP3qjIEO-xHr58SLac8yBhPHBhZb2jMMjB7-9Pdb_t-0fpZbsrDDEf6oq0YOz8IURxyWLwHwW7C6GhJbbH2b9EtOIPMgOBpxSc/s1600/opplextvlogo.jpeg",
-      "playlist_url": "http://tatatv.cc/stalker_portal/c/?mac=00:1A:79:00:0B:FB&serial=CEC3136A78DE3&deviceId=DE60FB58DBCE4531A1F4834F437CAB15E3E3198824B082A6FE8512421339C3E0&deviceId2=DE60FB58DBCE4531A1F4834F437CAB15E3E3198824B082A6FE8512421339C3E0&streamFormat=ts&type=stalker",
+      "playlist_url": "https://raw.githubusercontent.com/ProTube/m3/refs/heads/main/playlist.m3u",
       "cookie_url": ""
     },
     {
